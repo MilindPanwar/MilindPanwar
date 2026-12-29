@@ -1,4 +1,4 @@
-👋 Hi, I’m Milind — a Senior Flutter Developer, building high-performance, cross-platform applications with clean architecture, scalable state management, and pixel-perfect design.
+👋 Hi, I’m Milind — a Senior Software Developer, building high-performance, cross-platform applications with clean architecture, scalable state management, and pixel-perfect design.
 
 With a strong foundation in Computer Science & Engineering (B.Tech), I specialize in delivering production-ready Flutter apps that combine performance, maintainability, and great UX.
 
