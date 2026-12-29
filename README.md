@@ -1,37 +1,21 @@
-👋 Hi, I’m Milind Panwar
+👋 Hi, I’m Milind — a Senior Flutter Developer, building high-performance, cross-platform applications with clean architecture, scalable state management, and pixel-perfect design.
 
-I’m a Flutter Developer with 3+ years of experience, currently working as SDE 2 at Jarvis Technology. I specialize in building scalable, high-performance mobile applications with clean architecture and smooth user experiences.
+With a strong foundation in Computer Science & Engineering (B.Tech), I specialize in delivering production-ready Flutter apps that combine performance, maintainability, and great UX.
 
-Over the past few years, I’ve:
+💡 Technical Highlights:
+	•	10+ published Flutter apps — including projects crossing 2M+ and 500K+ downloads.
+	•	Deep expertise in BLoC, Riverpod, GetX, and Clean Architecture for scalable app design.
+	•	Strong command over Dart Isolates, WebSockets, Firebase, CI/CD, and Flutter Web.
+	•	Experienced in performance profiling, testing (unit, widget, integration), and code quality enforcement.
 
-📱 Designed and developed applications from scratch using Flutter & Dart
+🧠 Past Achievements:
+	•	Contributed to open source with 8 accepted PRs during Hacktoberfest ‘22.
+	•	Solved 250+ DSA problems on LeetCode, maintaining a 200-day streak.
+	•	Microsoft Future Ready Internship — deployed apps on Azure & GitHub Actions.
+	•	Earned NPTEL Elite-Silver in Java and completed Coding Blocks Java Master Crux for advanced DSA.
 
-⚡ Implemented state management solutions like Riverpod, BLoC, and Provider
+🎨 Beyond Code:
+I’m a storyteller at heart — blending code and creativity. I’ve performed Hindi poetry at multiple open-mic events across Delhi/NCR, written lyrics for the song “Ram Ka Dham” (sung by Kailash Kher, composed by Anu Malik, and recognized by Prime Minister Narendra Modi), and produced 20+ voice-over videos during the lockdown.
 
-🔥 Worked with Firebase, REST APIs, third-party integrations, and cloud services
 
-🎨 Focused on crafting intuitive UI/UX with responsive and pixel-perfect designs
-
-🚀 Worked on 2 apps with 1M+ downloads and 5 apps with 100K+ downloads
-
-I enjoy turning complex problems into simple, user-friendly solutions. My passion lies in creating apps that not only work efficiently but also delight users.
-
-🛠️ Tech Stack
-Languages & Frameworks: Flutter, Dart, Kotlin, Java
-
-State Management: Riverpod, BLoC, Provider
-
-Backend & APIs: REST APIs, Firebase, Supabase
-
-Tools & Platforms: Git, GitHub, Android Studio, VS Code, CI/CD
-
-Architecture: MVC, MVVM, Clean Architecture
-
-🌱 Currently Exploring
-
-Advanced Flutter performance optimization
-
-AI-powered mobile applications
-
-Writing articles & creating content on Flutter development (YouTube, Medium, LinkedIn, Instagram)
-
+✨ I blend creativity with technology, building not just apps — but experiences that connect with people.
